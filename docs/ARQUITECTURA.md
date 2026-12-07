@@ -54,3 +54,5 @@ Sin red, el movimiento queda como borrador en Room; al volver la conexión se co
 | Transacciones de Firestore para cada movimiento | Dos usuarios a la vez no pueden dejar un saldo inconsistente |
 | Foto como miniatura en el documento | Evita depender de un servicio de almacenamiento de pago |
 | Dominio en Kotlin puro | Las reglas de negocio se prueban en segundos, sin emulador |
+
+Cada decisión, con su contexto y sus consecuencias: [decisiones/](decisiones/).

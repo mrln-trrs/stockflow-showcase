@@ -6,7 +6,8 @@
 
 Kotlin · Jetpack Compose · Material 3 · Firebase · Room · Retrofit · ML Kit
 
-[Ver la página del proyecto](https://mrln-trrs.github.io/stockflow-showcase/)
+[Ver la página del proyecto](https://mrln-trrs.github.io/stockflow-showcase/) ·
+[Portafolio](https://mte-portafolio.vercel.app/es/projects)
 
 </div>
 
@@ -49,8 +50,7 @@ valorizado por costo promedio ponderado** (NIC 2), y sigue funcionando sin conex
 
 ## Arquitectura
 
-Diagramas de despliegue, capas, modelo de datos, flujos y decisiones: [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md).
-
+Diagramas de despliegue, capas, modelo de datos y flujos: [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md). Decisiones: [docs/decisiones/](docs/decisiones/).
 
 - **MVVM:** pantallas Compose → ViewModel → Repository; las pantallas nunca tocan la base de datos.
 - **Firebase:** Auth, Cloud Firestore con transacciones y reglas por rol, Cloud Messaging.
