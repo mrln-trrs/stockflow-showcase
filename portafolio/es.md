@@ -7,7 +7,7 @@ summary: Inventario de almacén desde el celular, con kardex valorizado, escáne
 projectStatus: completed
 stack: [Kotlin, Jetpack Compose, Firebase, Room, Retrofit, ML Kit]
 repoUrl: https://github.com/mrln-trrs/stockflow-showcase
-demoUrl: https://mrln-trrs.github.io/stockflow-showcase/
+demoUrl: https://mte-portafolio.vercel.app/es/projects/stockflow/showcase
 startedAt: 2026-11-30
 sections: [architecture]
 ---

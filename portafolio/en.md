@@ -7,7 +7,7 @@ summary: Warehouse inventory from the phone, with a valued stock ledger, scanner
 projectStatus: completed
 stack: [Kotlin, Jetpack Compose, Firebase, Room, Retrofit, ML Kit]
 repoUrl: https://github.com/mrln-trrs/stockflow-showcase
-demoUrl: https://mrln-trrs.github.io/stockflow-showcase/
+demoUrl: https://mte-portafolio.vercel.app/en/projects/stockflow/showcase
 startedAt: 2026-11-30
 sections: [architecture]
 ---
