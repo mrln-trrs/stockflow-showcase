@@ -49,6 +49,9 @@ valorizado por costo promedio ponderado** (NIC 2), y sigue funcionando sin conex
 
 ## Arquitectura
 
+Diagramas de despliegue, capas, modelo de datos, flujos y decisiones: [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md).
+
+
 - **MVVM:** pantallas Compose → ViewModel → Repository; las pantallas nunca tocan la base de datos.
 - **Firebase:** Auth, Cloud Firestore con transacciones y reglas por rol, Cloud Messaging.
 - **Room y DataStore:** borradores de movimientos sin conexión y preferencias.
