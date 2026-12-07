@@ -1,4 +1,5 @@
 ---
+id: MyL3idQTALc8xssXMcLz
 title: StockFlow — almacén e inventario en Android con kardex valorizado
 excerpt: App Android para pymes que registra entradas, salidas y ajustes en tiempo real con kardex por costo promedio, escáner, trabajo sin conexión y tres idiomas.
 status: draft

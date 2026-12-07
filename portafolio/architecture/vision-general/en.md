@@ -1,9 +1,10 @@
 ---
+id: RxR5g5Q4gffj3KAelqxO
 title: Architecture overview
 excerpt: Deployment, MVVM layers, data model and how a stock movement is recorded, even offline.
 status: draft
 order: 1
-tags: [architecture, android, firebase]
+tags: [arquitectura, android, firebase]
 ---
 
 ## Deployment

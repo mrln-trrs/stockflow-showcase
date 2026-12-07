@@ -1,4 +1,5 @@
 ---
+id: MyL3idQTALc8xssXMcLz
 title: StockFlow — Android warehouse and inventory app with a valued stock ledger
 excerpt: Android app for small businesses that records receipts, issues and adjustments in real time with a weighted-average stock ledger, barcode scanning, offline work and three languages.
 status: draft

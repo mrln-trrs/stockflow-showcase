@@ -1,4 +1,5 @@
 ---
+id: RxR5g5Q4gffj3KAelqxO
 title: Visión general de la arquitectura
 excerpt: Despliegue, capas MVVM, modelo de datos y cómo se registra un movimiento, incluso sin conexión.
 status: draft
