@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StockFlow · Gestión de almacén e inventario en Android</title>
+<meta name="description" content="Aplicación Android con kardex valorizado, escáner, trabajo sin conexión y tres idiomas.">
+<style>
+:root{--t:#111;--s:#555;--b:#e5e5e5;--a:#0b57d0;--f:#fafafa}
+@media (prefers-color-scheme:dark){:root{--t:#eee;--s:#aaa;--b:#333;--a:#8ab4f8;--f:#161616}body{background:#0d0d0d}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--t)}
+main{max-width:1080px;margin:0 auto;padding:48px 20px 64px}
+header p.lead{font-size:1.2rem;color:var(--s);max-width:760px}h1{font-size:2.6rem;margin:0 0 .2em}h2{margin-top:2.4em;border-bottom:1px solid var(--b);padding-bottom:.3em}
+.chips span{display:inline-block;border:1px solid var(--b);border-radius:999px;padding:2px 12px;margin:0 6px 6px 0;font-size:.85rem;color:var(--s)}
+.nota{background:var(--f);border-left:4px solid var(--a);padding:10px 14px;color:var(--s)}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--b);padding:8px;text-align:left;vertical-align:top}th{width:22%}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.galeria.ancha{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+figure{margin:0}figure img{width:100%;border:1px solid var(--b);border-radius:10px;display:block}figcaption{font-size:.85rem;color:var(--s);text-align:center;margin-top:6px}
+pre{background:var(--f);border:1px solid var(--b);border-radius:8px;padding:14px;overflow:auto}
+footer{margin-top:48px;color:var(--s);font-size:.9rem}a{color:var(--a)}
+</style></head><body><main>
+<header><h1>StockFlow</h1>
+<p class="lead">Aplicación Android para la gestión de almacén e inventario con kardex valorizado por costo promedio ponderado, escáner de códigos, trabajo sin conexión y tres idiomas.</p>
+<div class="chips"><span>Kotlin</span><span>Jetpack Compose</span><span>Material 3</span><span>Firebase</span><span>Room</span><span>Retrofit</span><span>ML Kit</span></div>
+<p class="nota">Vitrina del proyecto: el código fuente es privado y está disponible a pedido.</p></header>
+<h2>Qué resuelve</h2>
+<p>Una pyme que anota su inventario en un cuaderno o una hoja de cálculo no sabe cuánto tiene ni cuánto vale: el saldo no coincide con el físico, los quiebres de stock se descubren tarde y las mermas no se registran. StockFlow registra entradas, salidas y ajustes desde el celular, en tiempo real, con su kardex valorizado (NIC 2), aun sin conexión.</p>
+<h2>Funciones</h2><table>
+<tr><th>Inventario</th><td>Productos con foto, SKU y GTIN validado por dígito de control GS1; vista en lista o cuadrícula.</td></tr>
+<tr><th>Kardex</th><td>Entradas, salidas y ajustes con costo promedio ponderado. Un movimiento no se edita: se anula con un contramovimiento.</td></tr>
+<tr><th>Sin conexión</th><td>Sin red, el movimiento queda como borrador local y se confirma al volver la conexión, sin duplicados.</td></tr>
+<tr><th>Dispositivo</th><td>Escáner (EAN, UPC, QR) con pitido, cámara y galería, GPS con distancia al almacén, acelerómetro, notificaciones de stock bajo y mensajes push.</td></tr>
+<tr><th>Proveedor</th><td>Catálogo externo con Retrofit: búsqueda y orden de reposición.</td></tr>
+<tr><th>Seguridad</th><td>Correo o Google, roles administrador y almacenero, reglas de Firestore que validan el saldo en el servidor.</td></tr>
+<tr><th>Idiomas</th><td>Español, inglés y portugués con formatos regionales; cambio en vivo; tema claro u oscuro.</td></tr></table>
+<h2>Capturas</h2><div class="galeria">
+<figure><img src="img/login.jpg" alt="Inicio de sesión" loading="lazy"><figcaption>Inicio de sesión</figcaption></figure>
+<figure><img src="img/menu.jpg" alt="Menú con indicadores" loading="lazy"><figcaption>Menú con indicadores</figcaption></figure>
+<figure><img src="img/productos.jpg" alt="Productos" loading="lazy"><figcaption>Productos</figcaption></figure>
+<figure><img src="img/productos_cuadricula.jpg" alt="Vista en cuadrícula" loading="lazy"><figcaption>Vista en cuadrícula</figcaption></figure>
+<figure><img src="img/producto_detalle.jpg" alt="Detalle del producto" loading="lazy"><figcaption>Detalle del producto</figcaption></figure>
+<figure><img src="img/movimiento.jpg" alt="Registrar movimiento" loading="lazy"><figcaption>Registrar movimiento</figcaption></figure>
+<figure><img src="img/movimiento_detalle.jpg" alt="Detalle del movimiento" loading="lazy"><figcaption>Detalle del movimiento</figcaption></figure>
+<figure><img src="img/borradores.jpg" alt="Borradores sin conexión" loading="lazy"><figcaption>Borradores sin conexión</figcaption></figure>
+<figure><img src="img/escaner.jpg" alt="Escáner de códigos" loading="lazy"><figcaption>Escáner de códigos</figcaption></figure>
+<figure><img src="img/producto_form_error.jpg" alt="GTIN no válido" loading="lazy"><figcaption>GTIN no válido</figcaption></figure>
+<figure><img src="img/almacen_gps.jpg" alt="Almacén con GPS" loading="lazy"><figcaption>Almacén con GPS</figcaption></figure>
+<figure><img src="img/proveedor_orden.jpg" alt="Orden al proveedor" loading="lazy"><figcaption>Orden al proveedor</figcaption></figure>
+</div><h2>Tres idiomas</h2><div class="galeria">
+<figure><img src="img/kardex_es.jpg" alt="Español" loading="lazy"><figcaption>Español</figcaption></figure>
+<figure><img src="img/kardex_en.jpg" alt="English" loading="lazy"><figcaption>English</figcaption></figure>
+<figure><img src="img/kardex_pt.jpg" alt="Português" loading="lazy"><figcaption>Português</figcaption></figure>
+</div><h2>Notificación de stock bajo</h2>
+<figure><img src="img/notificacion.jpg" alt="Notificación de stock bajo" loading="lazy"></figure>
+<h2>Arquitectura</h2><ul>
+<li><b>MVVM:</b> pantallas Compose → ViewModel → Repository.</li>
+<li><b>Firebase:</b> Auth, Cloud Firestore con transacciones y reglas por rol, Cloud Messaging.</li>
+<li><b>Room y DataStore:</b> borradores sin conexión y preferencias.</li>
+<li><b>Dominio en Kotlin puro:</b> kardex, GTIN y formatos, con 75 pruebas unitarias.</li>
+<li><b>APK release firmada</b> para Android 7.0 o superior, probada en teléfonos reales.</li></ul>
+<footer>Proyecto del curso Desarrollo de Aplicaciones Móviles (Ingeniería de Sistemas, UPSJB, 2026) · Marlon Torres Espinoza (<a href="https://github.com/mrln-trrs">mrln-trrs</a>) y Rubén Patiño Bendezú (<a href="https://github.com/SIX1229">SIX1229</a>) · © 2026, todos los derechos reservados.</footer>
+</main></body></html>
